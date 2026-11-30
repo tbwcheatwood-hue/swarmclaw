@@ -15,7 +15,36 @@ Build and run autonomous AI agents with OpenClaw, Hermes, multiple model provide
 
 ## Screenshot
 
-![SwarmClaw dashboard](assets/screenshot.svg)
+![SwarmClaw dashboard](assets/home.png)
+
+## App Screenshots
+
+<table>
+  <tr>
+    <td><b>Login</b></td>
+    <td><b>Setup Wizard</b></td>
+  </tr>
+  <tr>
+    <td><img src="assets/login.png" width="300"/></td>
+    <td><img src="assets/setup.png" width="300"/></td>
+  </tr>
+  <tr>
+    <td><b>Agents</b></td>
+    <td><b>Chatrooms</b></td>
+  </tr>
+  <tr>
+    <td><img src="assets/agents.png" width="300"/></td>
+    <td><img src="assets/chatrooms.png" width="300"/></td>
+  </tr>
+  <tr>
+    <td><b>Providers</b></td>
+    <td><b>Settings</b></td>
+  </tr>
+  <tr>
+    <td><img src="assets/providers.png" width="300"/></td>
+    <td><img src="assets/settings.png" width="300"/></td>
+  </tr>
+</table>
 
 ---
 
@@ -29,7 +58,7 @@ Everything runs locally. The Next.js server serves the dashboard, agents talk to
 
 ## Quick Start
 
-![Setup flow](assets/setup-flow.svg)
+![Setup flow](assets/setup.png)
 
 ### Prerequisites
 
