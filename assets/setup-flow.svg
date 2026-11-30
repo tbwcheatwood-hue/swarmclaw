@@ -1,0 +1,33 @@
+<svg width="800" height="350" viewBox="0 0 800 350" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#64748b" />
+    </marker>
+  </defs>
+  <rect width="800" height="350" fill="#f8fafc" />
+  <text x="400" y="28" fill="#0f172a" font-family="system-ui,sans-serif" font-size="18" font-weight="700" text-anchor="middle">First-Run Setup Flow</text>
+  <rect x="60" y="70" width="160" height="70" fill="#dbeafe" rx="8" stroke="#3b82f6" stroke-width="2" />
+  <text x="140" y="95" fill="#1e3a8a" font-family="system-ui,sans-serif" font-size="14" font-weight="600" text-anchor="middle">1. Clone</text>
+  <text x="140" y="115" fill="#1e3a8a" font-family="system-ui,sans-serif" font-size="12" text-anchor="middle">git clone repo</text>
+  <rect x="270" y="70" width="160" height="70" fill="#dbeafe" rx="8" stroke="#3b82f6" stroke-width="2" />
+  <text x="350" y="95" fill="#1e3a8a" font-family="system-ui,sans-serif" font-size="14" font-weight="600" text-anchor="middle">2. Install</text>
+  <text x="350" y="115" fill="#1e3a8a" font-family="system-ui,sans-serif" font-size="12" text-anchor="middle">npm install</text>
+  <rect x="480" y="70" width="160" height="70" fill="#dbeafe" rx="8" stroke="#3b82f6" stroke-width="2" />
+  <text x="560" y="95" fill="#1e3a8a" font-family="system-ui,sans-serif" font-size="14" font-weight="600" text-anchor="middle">3. Setup</text>
+  <text x="560" y="115" fill="#1e3a8a" font-family="system-ui,sans-serif" font-size="12" text-anchor="middle">npm run setup:easy</text>
+  <rect x="690" y="70" width="50" height="70" fill="#f1f5f9" rx="8" stroke="#94a3b8" stroke-width="2" />
+  <text x="715" y="108" fill="#64748b" font-family="system-ui,sans-serif" font-size="11" font-weight="600" text-anchor="middle">→</text>
+  <rect x="60" y="180" width="160" height="70" fill="#dcfce7" rx="8" stroke="#22c55e" stroke-width="2" />
+  <text x="140" y="205" fill="#166534" font-family="system-ui,sans-serif" font-size="14" font-weight="600" text-anchor="middle">4. Build</text>
+  <text x="140" y="225" fill="#166534" font-family="system-ui,sans-serif" font-size="12" text-anchor="middle">npm run build</text>
+  <rect x="270" y="180" width="160" height="70" fill="#dcfce7" rx="8" stroke="#22c55e" stroke-width="2" />
+  <text x="350" y="205" fill="#166534" font-family="system-ui,sans-serif" font-size="14" font-weight="600" text-anchor="middle">5. Run</text>
+  <text x="350" y="225" fill="#166534" font-family="system-ui,sans-serif" font-size="12" text-anchor="middle">npm run dev</text>
+  <rect x="480" y="180" width="260" height="70" fill="#fef3c7" rx="8" stroke="#f59e0b" stroke-width="2" />
+  <text x="610" y="205" fill="#92400e" font-family="system-ui,sans-serif" font-size="14" font-weight="600" text-anchor="middle">6. Configure</text>
+  <text x="610" y="225" fill="#92400e" font-family="system-ui,sans-serif" font-size="12" text-anchor="middle">Open http://localhost:3456, enter access key</text>
+  <line x1="220" y1="105" x2="270" y2="105" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)" />
+  <line x1="430" y1="105" x2="480" y2="105" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)" />
+  <line x1="220" y1="215" x2="270" y2="215" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)" />
+  <line x1="430" y1="215" x2="480" y2="215" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)" />
+</svg>

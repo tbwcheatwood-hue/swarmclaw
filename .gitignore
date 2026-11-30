@@ -1,0 +1,14 @@
+node_modules/
+.next/
+.env.local
+.env
+data/
+dist/
+electron-dist/
+*.log
+npm-debug.log*
+.DS_Store
+.idea/
+.vscode/
+coverage/
+.turbo/
